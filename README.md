@@ -1,1 +1,5 @@
 some dummy files for ece30864 prelab 03
+
+Social media app task completion list: 
+
+- Added registration functionality with email + psswd!
