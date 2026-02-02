@@ -4,3 +4,4 @@ Social media app task completion list:
 
 - Added registration functionality with email + psswd!
 - Added login / logout functionality and UI!
+- Added text post functionality!
