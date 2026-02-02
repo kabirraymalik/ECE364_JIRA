@@ -6,3 +6,4 @@ Social media app task completion list:
 - Added login / logout functionality and UI!
 - Added text post functionality!
 - Added feed view!
+- Added like/ unlike functionality + interaction
